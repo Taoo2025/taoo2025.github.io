@@ -3,3 +3,5 @@
 
 .focus-mode .rail{display:none}.focus-mode .shell{grid-template-columns:minmax(0,1fr)}.focus-mode .deck-controls{padding-left:36px}.focus-mode main{max-width:1450px}
 @media(max-width:760px){.focus-mode .deck-controls{padding-left:18px}}
+
+.designer-note{margin-top:42px;padding:30px 34px;background:#e1eeee;border-left:3px solid var(--teal);border-radius:0 12px 12px 0}.designer-note h3{font-size:24px;color:var(--teal);margin-bottom:20px}.designer-note p{font-size:18px;line-height:1.85;max-width:78ch;margin:0 0 18px}.designer-note p:last-child{margin-bottom:0}@media(max-width:760px){.designer-note{padding:24px 20px}.designer-note p{font-size:16px}}
