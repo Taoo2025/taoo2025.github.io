@@ -2,19 +2,19 @@
 
 Public presentation: https://taoo2025.github.io/carelink/report/
 
-An English-default, Chinese-switchable walkthrough of the existing Nigeria/FCT prototype. Seven chapters total **15 minutes of suggested speaking and interaction time**; this is a guide, not a timed usability-study result. Reading mode shows all chapters, focus mode hides the chapter rail, and the product can be operated inside the page or opened separately. A laptop or desktop is recommended for the three-panel map workspace; the narrative also adapts to narrow screens.
+An English-default, Chinese-switchable walkthrough of the existing Nigeria/FCT prototype. Seven chapters introduce the project without a fixed presentation length. Reading mode shows all chapters, focus mode hides the chapter rail, and the product can be operated inside the page or opened separately. A laptop or desktop is recommended for the three-panel map workspace; the narrative also adapts to narrow screens.
 
 ## Presentation sequence
 
-| Chapter | Time | Operation and evidence |
-|---|---:|---|
-| Purpose | 1:30 | Explain facility-to-facility planning and the Nigeria/FCT pilot. |
-| Data and methods | 2:00 | Show the six-source table; distinguish national browsing from FCT integrated calculations. |
-| Place and population | 2:00 | Filter Abaji (47 facilities), inspect Odu's registered-versus-coordinate LGA conflict, reset and toggle WorldPop. The PDP context panel is available for historical survey figures. |
-| Higher-level road routes | 3:00 | Search Oripisaka, inspect the three candidates, select Rubochi. Rubochi is the **second** candidate for cross-LGA illustration, not the nearest or a clinical recommendation. |
-| DIOS evidence | 3:00 | Inspect the Gwarinpa article; separate program scope, mentioned hospital and meeting location. Show the 12 outside-FCT clues and 79 source-limited records. |
-| Plans and handoff | 2:00 | Preserve the selected route, enter author and rationale, save, review with evidence, export JSON and demonstrate importing in another browser. Only use clearly labelled test planning records; never enter patient identities. |
-| Results and future | 1:30 | Explain delivered functions, evidence limits, and future validation/data requirements. |
+| Chapter | Operation and evidence |
+|---|---|
+| Purpose | Explain facility-to-facility planning and the Nigeria/FCT pilot. |
+| Data and methods | Show the six-source table; distinguish national browsing from FCT integrated calculations. |
+| Place and population | Filter Abaji (47 facilities), inspect Odu's registered-versus-coordinate LGA conflict, reset and toggle WorldPop. The PDP context panel is available for historical survey figures. |
+| Higher-level road routes | Search Oripisaka, inspect the three candidates, select Rubochi. Rubochi is the **second** candidate for cross-LGA illustration, not the nearest or a clinical recommendation. |
+| DIOS evidence | Inspect the Gwarinpa article; separate program scope, mentioned hospital and meeting location. Show the 12 outside-FCT clues and 79 source-limited records. |
+| Plans and handoff | Preserve the selected route, enter author and rationale, save, review with evidence, export JSON and demonstrate importing in another browser. Only use clearly labelled test planning records; never enter patient identities. |
+| Results and future | Explain delivered functions, evidence limits, and future validation/data requirements. |
 
 The step buttons display instructions; **they do not automatically operate the embedded product**. Users click the actual controls in the product. Hospital state is retained between chapters 3, 4 and 6; DIOS has a separate persistent frame. The presentation does not inject a pre-saved clinical or QA record.
 
