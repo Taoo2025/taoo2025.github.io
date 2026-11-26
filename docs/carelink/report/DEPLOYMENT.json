@@ -1,8 +1,118 @@
 {
-  "url": "https://taoo2025.github.io/carelink/report/",
-  "repository": "Taoo2025/taoo2025.github.io",
-  "productBaseline": "73d891fd57053c1be24d5697692345370802a02c",
   "date": "2026-11-26",
-  "status": "Public deployment verification pending; local UI and data review completed.",
-  "publicVerified": false
+  "url": "https://taoo2025.github.io/carelink/report/",
+  "reportCommit": "486b18b68076c1d5b9c85de1478f83a3c1c56759",
+  "productBaseline": "73d891fd57053c1be24d5697692345370802a02c",
+  "publicVerified": true,
+  "workflowRun": "https://github.com/Taoo2025/taoo2025.github.io/actions/runs/45846932814",
+  "workflowConclusion": "success",
+  "browserChecks": [
+    "Public report loaded without login",
+    "EN and CN narrative switch",
+    "Hospital iframe loads 46146 records and 576 FCT records",
+    "Oripisaka and Rubochi selection yields actual 14.16km road route",
+    "DIOS iframe loads 262 Nigeria-tagged records and Gwarinpa deep link with pending human review"
+  ],
+  "httpChecks": [
+    {
+      "url": "https://taoo2025.github.io/carelink/report/",
+      "http": 200,
+      "matchesPublishedFiles": true,
+      "comparison": "CRLF/LF normalized; no other content changes allowed",
+      "byteIdentical": false,
+      "bytes": 2938,
+      "sha256": "ad43cf1b6ac0d75428310ae3731baea0a77bcf7c19d0b193198a062c1a94602f"
+    },
+    {
+      "url": "https://taoo2025.github.io/carelink/report/report.js",
+      "http": 200,
+      "matchesPublishedFiles": true,
+      "comparison": "CRLF/LF normalized; no other content changes allowed",
+      "byteIdentical": false,
+      "bytes": 32432,
+      "sha256": "32529a489f8347459d04d8382afebecadfa2144483a3cd6a3c0577ba6a457ecb"
+    },
+    {
+      "url": "https://taoo2025.github.io/carelink/report/report.css",
+      "http": 200,
+      "matchesPublishedFiles": true,
+      "comparison": "CRLF/LF normalized; no other content changes allowed",
+      "byteIdentical": false,
+      "bytes": 13967,
+      "sha256": "fd58682607743c84a75bd7f98fd91da799d1f0e16f2453989b95d71a633f195c"
+    },
+    {
+      "url": "https://taoo2025.github.io/carelink/report/evidence.json",
+      "http": 200,
+      "matchesPublishedFiles": true,
+      "comparison": "CRLF/LF normalized; no other content changes allowed",
+      "byteIdentical": true,
+      "bytes": 66382,
+      "sha256": "8cb58ede788ca53459eca4da61280b69aaefdea65160d1afc52e22cf33d0d825"
+    },
+    {
+      "url": "https://taoo2025.github.io/carelink/report/README.md",
+      "http": 200,
+      "matchesPublishedFiles": true,
+      "comparison": "CRLF/LF normalized; no other content changes allowed",
+      "byteIdentical": true,
+      "bytes": 5104,
+      "sha256": "cb5da4c3e348452245cf65ce94cb0897095791422adc754ad6c7efd0215aca02"
+    },
+    {
+      "url": "https://taoo2025.github.io/carelink/report/TEST_REPORT.md",
+      "http": 200,
+      "matchesPublishedFiles": true,
+      "comparison": "CRLF/LF normalized; no other content changes allowed",
+      "byteIdentical": true,
+      "bytes": 5113,
+      "sha256": "1df984220ff7378075818bd7527defb802df13d9ebfd92f96d669800d341ba79"
+    },
+    {
+      "url": "https://taoo2025.github.io/carelink/report/DATA_CHECKS.json",
+      "http": 200,
+      "matchesPublishedFiles": true,
+      "comparison": "CRLF/LF normalized; no other content changes allowed",
+      "byteIdentical": false,
+      "bytes": 967,
+      "sha256": "ae3fe4f12bb369ab97fca540f5d5cd88859fe0b627107a43942649f11430cd68"
+    },
+    {
+      "url": "https://taoo2025.github.io/carelink/?view=hospitals",
+      "http": 200,
+      "matchesPublishedFiles": true,
+      "comparison": "CRLF/LF normalized; no other content changes allowed",
+      "byteIdentical": false,
+      "bytes": 528,
+      "sha256": "2d08f88e5f96ed7f93365c2d4e200f92636cba988f65ac9f8c455334cc76f117"
+    },
+    {
+      "url": "https://taoo2025.github.io/carelink/?view=signals",
+      "http": 200,
+      "matchesPublishedFiles": true,
+      "comparison": "CRLF/LF normalized; no other content changes allowed",
+      "byteIdentical": false,
+      "bytes": 528,
+      "sha256": "2d08f88e5f96ed7f93365c2d4e200f92636cba988f65ac9f8c455334cc76f117"
+    },
+    {
+      "url": "https://taoo2025.github.io/carelink/assets/index-aMvR_z3m.js",
+      "http": 200,
+      "matchesPublishedFiles": true,
+      "comparison": "CRLF/LF normalized; no other content changes allowed",
+      "byteIdentical": false,
+      "bytes": 460941,
+      "sha256": "3cd8d78305a304426de819f1ad645b50dcc5099a0136fb4630c4be452545512d"
+    },
+    {
+      "url": "https://taoo2025.github.io/carelink/assets/index-Ba2GFdBs.css",
+      "http": 200,
+      "matchesPublishedFiles": true,
+      "comparison": "CRLF/LF normalized; no other content changes allowed",
+      "byteIdentical": false,
+      "bytes": 22505,
+      "sha256": "a4f50b4e17c31e7cbc970f39a963ac967e14612e20b40f620a3eabdda7253e6a"
+    }
+  ],
+  "scope": "Verifies deployment and demonstrated software behavior, not clinical effectiveness or all possible workflows."
 }
