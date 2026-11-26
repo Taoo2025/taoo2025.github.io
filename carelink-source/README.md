@@ -4,6 +4,8 @@ Submission documentation updated: 13 November 2026.
 
 [Open hospital and referral workspace](https://taoo2025.github.io/carelink/?view=hospitals) · [Open DIOS signals workspace](https://taoo2025.github.io/carelink/?view=signals)
 
+[Interactive project report — EN / CN, 15-minute walkthrough](https://taoo2025.github.io/carelink/report/) · [Report methods and demonstration guide](docs/汇报网站_方法与演示.md) · [Report verification record](../docs/carelink/report/TEST_REPORT.md)
+
 CareLink helps users inspect registered health facilities, identify higher-level referral candidates, compare road access and review public maternal-health signals. It combines real source records with transparent modelling assumptions and human review. It is a referral-planning and evidence-review prototype: it does not confirm clinical suitability, hospital acceptance or a completed patient transfer.
 
 The interface defaults to **EN** for new visitors, offers **CN / EN**, and remembers the user's choice. Facility names, news content, evidence and user-entered notes retain their source language.

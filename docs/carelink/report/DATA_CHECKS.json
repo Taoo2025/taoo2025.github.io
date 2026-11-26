@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-26",
+  "baseline": "73d891fd57053c1be24d5697692345370802a02c",
+  "checks": "passed",
+  "facilities": 46146,
+  "FCT": 576,
+  "withinFCT": 572,
+  "routeCount": 1698,
+  "routeOrigins": 566,
+  "population": {
+    "population": 5088860.769,
+    "cells": 7067,
+    "allWithin5km": 5060148.561,
+    "allWithin10km": 5088836.659,
+    "higherWithin5km": 3371640.744,
+    "higherWithin10km": 4659003.122
+  },
+  "sourceReview": {
+    "原文已读取": 183,
+    "页面不匹配或正文不足": 3,
+    "原文不可访问": 76
+  },
+  "hashes": {
+    "nigeria_facilities_clean.json.gz": "a8f0fc7da8230c75b9b4e6f33fb305f5bf0d6ef02db9a8adef0c8179e0633f32",
+    "fct_routes.json.gz": "7d9cff3eac35259c4bb157f466c6587eb1d55eeea086e1fc6aeea04959c84839",
+    "worldpop_summary.json.gz": "5ff0db1458038f3dca31ebb9f215441d9927efe814abdf1fecf756cd0d766f2b",
+    "dios_location_checks.json.gz": "322d6fc050fd92aab08e024dbdbcc06ac8ae8ac2ab1af56b568076effed67143"
+  }
+}
